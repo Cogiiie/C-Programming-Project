@@ -10,8 +10,8 @@ A simple console program in C for practicing Korean vocabulary with quizzes.
 
 | Name | Student ID | Responsibilities |
 |------|-----------|------------------|
-| `<Student A name>` | `<ID>` | Word dictionary (arrays), `show_words()`, `quiz_choice()` |
-| `<Student B name>` | `<ID>` | `main()` and menu, `print_menu()`, `read_number()`, `show_stats()` |
+| `<임진길>` | `<202605138>` | Word dictionary (arrays), `show_words()`, `quiz_choice()` |
+| `<남블라디미르>` | `<202605137>` | `main()` and menu, `print_menu()`, `read_number()`, `show_stats()` |
 
 ## 2. Purpose
 
@@ -102,9 +102,3 @@ C-Programming-Project/
 - Save the progress to a file
 - Add new words from the keyboard
 - More words and categories (food, school, travel)
-
-## 11. Reflection
-
-`<Student A: write 2–3 sentences about what you learned.>`
-
-`<Student B: write 2–3 sentences about what you learned.>`
